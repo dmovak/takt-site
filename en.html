@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#f9f2de">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Takt — messaging and email for Android and Linux</title>
-<meta name="description" content="Bring Telegram, WhatsApp, texts and email from the same person into one conversation. Search across accounts and choose where to reply.">
+<meta name="description" content="One contact across Telegram, WhatsApp, email and SMS. Search chats and email together. Find shared files in each person’s profile.">
 <link rel="canonical" href="https://taktmail.online/en.html">
 <link rel="alternate" hreflang="ru" href="https://taktmail.online/">
 <link rel="alternate" hreflang="en" href="https://taktmail.online/en.html">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Takt — one person, one chat">
-<meta property="og:description" content="Telegram, WhatsApp, email and texts in one conversation. You choose where to reply.">
+<meta property="og:description" content="One contact across Telegram, WhatsApp, email and SMS. One search for chats and email.">
 <meta property="og:url" content="https://taktmail.online/en.html">
 <meta property="og:image" content="https://taktmail.online/assets/takt-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -71,7 +71,7 @@
 <div class="wrap intro">
   <div class="pitch">
     <h1 id="headline">One person.<br><em>One chat.</em></h1>
-    <p>Takt brings Telegram, WhatsApp, email and texts from the same person into one conversation. You choose where to reply.</p>
+    <p>Anna has <a href="#features">one profile</a> in Takt for Telegram, WhatsApp and email. <a href="#mail">One search</a> covers chats, email and texts.</p>
     <div class="actions">
       <a href="https://github.com/dmovak/dmovak.github.io/releases/latest/download/Takt-Android.apk" class="button primary" type="application/vnd.android.package-archive"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg>Download for Android</a>
       <a href="#features" class="button ghost">See how it works <svg class="icon down" aria-hidden="true"><use href="#down"/></svg></a>
@@ -109,63 +109,135 @@
   </figure>
 </div>
 </section>
-<section class="wrap features" id="features" aria-label="Features">
+<section class="wrap trip" id="features" aria-labelledby="material-title">
+  <div class="story-text">
+    <div class="platform"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg> Android</div>
+    <h2 id="material-title">One contact <em>across apps</em></h2>
+    <p>Open Anna’s profile to find the tickets she emailed, the route from Telegram and the boat booking from WhatsApp.</p>
+    <p>Forgot your coach number? In Takt, press and hold Tickets.pdf to open Anna’s email.</p>
+  </div>
+  <div class="shelf">
+    <div class="catalogue">
+      <div class="person"><img src="./assets/anna.webp" alt="" width="50" height="50"><div><b>Anna Sokolova</b><small>Shared files</small></div></div>
+      <fieldset class="pills">
+        <legend class="visually-hidden">File direction</legend>
+        <label><input class="visually-hidden" type="radio" name="direction" id="both" checked>All</label>
+        <label><input class="visually-hidden" type="radio" name="direction" id="received">Received</label>
+        <label><input class="visually-hidden" type="radio" name="direction" id="sent">Sent</label>
+      </fieldset>
+      <div class="filelist" aria-live="polite">
+        <details class="doc inbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Boat booking.pdf</b><small><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp · Received</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>The boat’s ours from 11 to noon. Show this at the dock.</p>
+        </details>
+        <details class="doc inbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Tickets.pdf</b><small><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg> Gmail · Received</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p><b>Train tickets</b>Coach 5, seats 21 and 22. We leave at 8:25.</p>
+        </details>
+        <details class="doc inbound route" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Route.gpx</b><small><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram · Received</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>Here’s the lakeside trail. If we go clockwise, we’ll reach the café by lunch.</p>
+        </details>
+        <details class="doc outbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Timetable.pdf</b><small><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram · Sent</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>The 6:40 train back has a bike carriage.</p>
+        </details>
+      </div>
+    </div>
+    <p class="shelf-note">Select a file to see the original message.</p>
+  </div>
+</section>
+<section class="desk" id="mail">
+ <div class="wrap features" aria-labelledby="mail-title">
   <div class="stories">
-    <h2>Weekend <em>plans</em></h2>
+    <h2 id="mail-title">One search for <em>chats and email</em></h2>
     <fieldset class="choices">
       <legend class="visually-hidden">Choose an example</legend>
-      <label><input type="radio" name="story" class="visually-hidden" id="forward" checked><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg><span><strong>Forward just the tickets</strong><span>The email has two attachments. Pick what to share on Telegram. The email itself and the list of recipients stay in your inbox.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
-      <label><input type="radio" name="story" class="visually-hidden" id="find"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg><span><strong>Find the meeting spot</strong><span>Someone mentioned the station. Takt searches chats, email and texts together. Pick a service to narrow it down.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
-      <label><input type="radio" name="story" class="visually-hidden" id="reply"><svg class="icon switch" aria-hidden="true"><use href="#switch"/></svg><span><strong>Reply in another app</strong><span>You start typing on Telegram just as Anna texts you on WhatsApp. Switch where to send your reply and keep the words you’ve already typed.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="find" checked><svg class="icon search" aria-hidden="true"><use href="#search"/></svg><span><strong>Where did we discuss the contract?</strong><span>Search for “contract” to find the latest draft in your inbox and the discussion on Telegram.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="thread"><svg class="icon switch" aria-hidden="true"><use href="#switch"/></svg><span><strong>Read the thread as a chat</strong><span>Read the replies in Chat. Switch to Email to see who’s copied in.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="forward"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg><span><strong>Share just the contract on Telegram</strong><span>Select Contract.pdf. The invoice, email text and recipient list stay in your inbox.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
     </fieldset>
   </div>
   <div class="stage">
-    <div class="example attachments">
-      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Train tickets</b></div>
-      <fieldset>
-        <legend>Which files do you want to forward?</legend>
-        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Tickets.pdf</strong><small>248 KB</small></span><input type="checkbox" id="tickets" checked></label>
-        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Receipt.pdf</strong><small>64 KB</small></span><input type="checkbox" id="receipt"></label>
-      </fieldset>
-      <div class="preview" aria-live="polite">
-        <div><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><b>Friends</b> · Telegram</div>
-        <div class="preview-files"><span class="pdf1"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Tickets.pdf</span><span class="pdf2"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Receipt.pdf</span><span class="empty">Select at least one file</span></div>
-      </div>
-    </div>
     <div class="example finding">
-      <div class="query"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg>station</div>
+      <div class="query"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg>contract</div>
       <fieldset class="pills">
-        <legend class="visually-hidden">Search in</legend>
+        <legend class="visually-hidden">Filter results</legend>
         <label><input type="radio" class="visually-hidden" name="filter" id="all" checked>All</label>
-        <label><input type="radio" class="visually-hidden" name="filter" id="wa">WhatsApp</label>
         <label><input type="radio" class="visually-hidden" name="filter" id="gm">Gmail</label>
-        <label><input type="radio" class="visually-hidden" name="filter" id="sms">SMS</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="tg">Telegram</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="wa">WhatsApp</label>
       </fieldset>
       <div aria-live="polite" class="hits">
-        <div class="hit wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><div><b>Anna Sokolova</b><span>Meet you at the <mark>station</mark> at 8?</span></div></div>
-        <div class="hit gm"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><div><b>Train tickets</b><span>Departs at 08:25 from Central <mark>Station</mark></span></div></div>
-        <div class="hit sms"><i>SMS</i><div><b>Taxi</b><span>Ride to the <mark>station</mark> at 07:30</span></div></div>
+        <div class="hit gm"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><span class="visually-hidden">Gmail</span><div><b>Irene · Final version</b><span>One change to the <mark>contract</mark>.</span></div></div>
+        <div class="hit tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span><div><b>Studio</b><span>The <mark>contract</mark> is approved.</span></div></div>
+        <div class="hit wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span><div><b>Alex</b><span>How’s the <mark>contract</mark> coming along?</span></div></div>
       </div>
     </div>
-    <div class="example replying">
-      <div class="example-head"><img src="./assets/anna.webp" alt="" width="42" height="42"><b>Anna Sokolova</b></div>
-      <div class="bubble"><div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>09:38</time></div>Meet you at the station at 8?</div>
-      <fieldset class="pills">
-        <legend>Where should Anna get your reply?</legend>
-        <label><input type="radio" class="visually-hidden" name="route" id="via-tg" checked><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram</label>
-        <label><input type="radio" class="visually-hidden" name="route" id="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp</label>
+    <div class="example thread">
+      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Final version</b></div>
+      <fieldset class="pills"><legend class="visually-hidden">View as</legend>
+        <label><input type="radio" name="view" class="visually-hidden" id="letters">Email</label>
+        <label><input type="radio" name="view" class="visually-hidden" id="as-chat" checked>Chat</label>
       </fieldset>
-      <div class="draft" aria-live="polite"><span class="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span></span><span class="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span></span>Main entrance. I’ll bring coffee!</div>
+      <div class="mailroom" aria-live="polite">
+        <div><small>You → Irene</small>Are the dates still the same?</div>
+        <div><small>Irene → you, Alex</small>Yes. One change to the contract. I added the studio address.<b><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Contract.pdf · Invoice.pdf</b></div>
+      </div>
+    </div>
+    <div class="example attachments">
+      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Final version</b></div>
+      <fieldset>
+        <legend>Which files do you want to forward?</legend>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Contract.pdf</strong><small>248 KB</small></span><input type="checkbox" id="contract" checked></label>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Invoice.pdf</strong><small>64 KB</small></span><input type="checkbox" id="invoice"></label>
+      </fieldset>
+      <div class="preview" aria-live="polite">
+        <div><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><b>Studio</b> · Telegram</div>
+        <div class="preview-files"><span class="pdf1"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Contract.pdf</span><span class="pdf2"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Invoice.pdf</span><span class="empty">Select at least one file</span></div>
+      </div>
     </div>
     <p class="demo-note">This is a demo. Nothing gets sent.</p>
+  </div>
+ </div>
+</section>
+<section class="wrap trip second" id="wa-on-android" aria-labelledby="wa-title">
+  <div class="story-text">
+    <div class="platform"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg> Android · Cloud connection</div>
+    <h2 id="wa-title">WhatsApp on a <em>second phone</em></h2>
+    <p>Choose WhatsApp in Takt on your second phone. Confirm the code or scan the QR code in WhatsApp on your main phone.</p>
+    <p>Turn on notifications to see messages on your lock screen while Takt runs in the background.</p>
+    <p class="wa-info">With a cloud connection, Takt’s server acts as a linked device and can read messages and attachments. <a href="./privacy-en.html#whatsapp">How to disconnect</a></p>
+  </div>
+  <div class="lock-stage">
+    <input type="checkbox" id="unlocked" class="visually-hidden" aria-label="Open chat from notification" aria-controls="wa-chat">
+    <div class="locked">
+      <svg class="padlock icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="5.5" y="10" width="13" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <time>07:53</time>
+      <label for="unlocked" class="alert"><span class="signal"><svg class="icon syncopa" aria-hidden="true"><use href="#syncopa"/></svg> Takt<small>now</small></span><strong>New WhatsApp message</strong></label>
+      <span class="nudge">Tap the notification</span>
+    </div>
+    <div class="unlocked" id="wa-chat">
+    <div class="example replying">
+      <div class="example-head"><img src="./assets/anna.webp" alt="" width="42" height="42"><div><b>Anna Sokolova</b><small>Combined conversation</small></div></div>
+      <div class="bubble"><div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>07:53</time></div>The main entrance is closed. I’m by the north entrance!</div>
+      <fieldset class="pills">
+        <legend>Where should Anna get your reply?</legend>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram</label>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-wa" checked><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp</label>
+      </fieldset>
+      <div class="draft" aria-live="polite"><span class="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span></span><span class="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span></span>On my way. I’ve got coffee!</div>
+    </div>
+      <label for="unlocked" class="relock"><svg class="icon back" aria-hidden="true"><use href="#back"/></svg> Back to the notification</label>
+    </div>
   </div>
 </section>
 <section class="reading" id="subscriptions">
   <div class="wrap feed">
     <div class="story-text">
       <h2>Channels and newsletters, one <em>feed</em></h2>
-      <p>A local guide posts a trail on Telegram. The weather forecast arrives by email. Read both in Subscriptions and keep your chats for conversations.</p>
-      <p>With your Takt devices linked and the same Telegram account on both, you can pick up a channel on your computer right where you left off on your phone.</p>
+      <p>Read your guide’s Telegram channel and the weather newsletter in Subscriptions. Personal messages stay in Chats.</p>
+      <p>Link your devices in Takt and sign in to the same Telegram account. Pick up on your computer at the post you last read on your phone.</p>
     </div>
     <figure class="postcard">
       <div class="post">

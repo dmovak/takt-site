@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#f9f2de">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Такт — мессенджер и почта для Android и Linux</title>
-<meta name="description" content="Такт собирает сообщения из Telegram, WhatsApp, SMS и письма от одного человека в общую переписку. Ищите по всем чатам и выбирайте, куда ответить.">
+<meta name="description" content="Единый контакт для Telegram, WhatsApp, почты и SMS. Ищите по чатам и письмам сразу. Фото и файлы из связанных переписок собраны в профиле человека.">
 <link rel="canonical" href="https://taktmail.online/">
 <link rel="alternate" hreflang="ru" href="https://taktmail.online/">
 <link rel="alternate" hreflang="en" href="https://taktmail.online/en.html">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Такт — один человек, один чат">
-<meta property="og:description" content="Telegram, WhatsApp, почта и SMS в одной переписке. Вы выбираете, куда ответить.">
+<meta property="og:description" content="Один контакт для Telegram, WhatsApp, почты и SMS. Единый поиск по чатам и письмам.">
 <meta property="og:url" content="https://taktmail.online/">
 <meta property="og:image" content="https://taktmail.online/assets/takt-ru.jpg">
 <meta property="og:image:width" content="1200">
@@ -71,7 +71,7 @@
 <div class="wrap intro">
   <div class="pitch">
     <h1 id="headline">Один человек.<br><em>Один чат.</em></h1>
-    <p>Такт объединяет Telegram, WhatsApp, почту и&nbsp;SMS. Откройте переписку с&nbsp;человеком и&nbsp;выберите, где ему ответить.</p>
+    <p>Аня в&nbsp;Telegram, WhatsApp и&nbsp;почте&nbsp;— <a href="#features">один контакт</a> в&nbsp;Такте. <a href="#mail">Единый поиск</a> по&nbsp;чатам, письмам и&nbsp;SMS.</p>
     <div class="actions">
       <a href="https://github.com/dmovak/dmovak.github.io/releases/latest/download/Takt-Android.apk" class="button primary" type="application/vnd.android.package-archive"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg>Скачать для Android</a>
       <a href="#features" class="button ghost">Как это работает <svg class="icon down" aria-hidden="true"><use href="#down"/></svg></a>
@@ -109,63 +109,135 @@
   </figure>
 </div>
 </section>
-<section class="wrap features" id="features" aria-label="Возможности">
+<section class="wrap trip" id="features" aria-labelledby="material-title">
+  <div class="story-text">
+    <div class="platform"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg> Android</div>
+    <h2 id="material-title">Единый контакт <em>для всех чатов</em></h2>
+    <p>Билеты из&nbsp;письма, маршрут из&nbsp;Telegram и&nbsp;бронь лодки из&nbsp;WhatsApp лежат в&nbsp;профиле Ани. Откройте «Материалы» → «Файлы».</p>
+    <p>Забыли номер вагона? В&nbsp;Такте удержите «Билеты.pdf», чтобы открыть письмо Ани.</p>
+  </div>
+  <div class="shelf">
+    <div class="catalogue">
+      <div class="person"><img src="./assets/anna.webp" alt="" width="50" height="50"><div><b>Аня Соколова</b><small>Материалы · Файлы</small></div></div>
+      <fieldset class="pills">
+        <legend class="visually-hidden">Кто отправил файл</legend>
+        <label><input class="visually-hidden" type="radio" name="direction" id="both" checked>Все</label>
+        <label><input class="visually-hidden" type="radio" name="direction" id="received">Получено</label>
+        <label><input class="visually-hidden" type="radio" name="direction" id="sent">Отправлено</label>
+      </fieldset>
+      <div class="filelist" aria-live="polite">
+        <details class="doc inbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Бронь лодки.pdf</b><small><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp · Получено</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>Лодка наша с 11 до 12. Покажем бронь на причале.</p>
+        </details>
+        <details class="doc inbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Билеты.pdf</b><small><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg> Gmail · Получено</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p><b>Билеты на поезд</b>Вагон 5, места 21 и 22. Поезд в 8:25.</p>
+        </details>
+        <details class="doc inbound route" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Маршрут.gpx</b><small><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram · Получено</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>Вот тропа вокруг озера. Если пойдём по часовой, к обеду будем у кафе.</p>
+        </details>
+        <details class="doc outbound" name="material">
+          <summary><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><b>Расписание.pdf</b><small><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram · Отправлено</small></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <p>Обратно удобно в 18:40. В этом поезде есть вагон для велосипедов.</p>
+        </details>
+      </div>
+    </div>
+    <p class="shelf-note">Выберите файл, чтобы прочитать сообщение.</p>
+  </div>
+</section>
+<section class="desk" id="mail">
+ <div class="wrap features" aria-labelledby="mail-title">
   <div class="stories">
-    <h2>Планы на <em>выходные</em></h2>
+    <h2 id="mail-title">Единый поиск <em>по&nbsp;чатам и&nbsp;почте</em></h2>
     <fieldset class="choices">
       <legend class="visually-hidden">Выберите пример</legend>
-      <label><input type="radio" name="story" class="visually-hidden" id="forward" checked><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg><span><strong>Переслать только билеты</strong><span>В письме два вложения. Выберите, что отправить в&nbsp;Telegram. Текст письма и&nbsp;адреса получателей останутся в&nbsp;почте.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
-      <label><input type="radio" name="story" class="visually-hidden" id="find"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg><span><strong>Вспомнить, где встречаемся</strong><span>Кто-то писал про вокзал. Такт ищет по&nbsp;чатам, письмам и&nbsp;SMS сразу. Чтобы сузить поиск, выберите сервис.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
-      <label><input type="radio" name="story" class="visually-hidden" id="reply"><svg class="icon switch" aria-hidden="true"><use href="#switch"/></svg><span><strong>Ответить в другом чате</strong><span>Начали писать Ане в&nbsp;Telegram, а&nbsp;она уже ждёт в&nbsp;WhatsApp? Смените сервис рядом с&nbsp;полем ввода. Набирать текст заново не&nbsp;придётся.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="find" checked><svg class="icon search" aria-hidden="true"><use href="#search"/></svg><span><strong>Где обсуждали договор?</strong><span>По&nbsp;слову «договор» Такт найдёт и&nbsp;письмо с&nbsp;правками, и&nbsp;вопрос Саши «Что с&nbsp;договором?»</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="thread"><svg class="icon switch" aria-hidden="true"><use href="#switch"/></svg><span><strong>Прочитать письма как чат</strong><span>В&nbsp;«Чате» удобно читать ответы подряд. В&nbsp;«Письмах» видно, кто в&nbsp;копии.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
+      <label><input type="radio" name="story" class="visually-hidden" id="forward"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg><span><strong>Отправить в Telegram только договор</strong><span>Выберите «Договор.pdf». Счёт, текст письма и&nbsp;адреса останутся в&nbsp;почте.</span></span><svg class="icon chevron" aria-hidden="true"><use href="#chevron"/></svg></label>
     </fieldset>
   </div>
   <div class="stage">
-    <div class="example attachments">
-      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Билеты на поезд</b></div>
-      <fieldset>
-        <legend>Что переслать из письма?</legend>
-        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Билеты.pdf</strong><small>248 КБ</small></span><input type="checkbox" id="tickets" checked></label>
-        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Чек.pdf</strong><small>64 КБ</small></span><input type="checkbox" id="receipt"></label>
-      </fieldset>
-      <div class="preview" aria-live="polite">
-        <div><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><b>Друзья</b> · Telegram</div>
-        <div class="preview-files"><span class="pdf1"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Билеты.pdf</span><span class="pdf2"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Чек.pdf</span><span class="empty">Выберите хотя бы один файл</span></div>
-      </div>
-    </div>
     <div class="example finding">
-      <div class="query"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg>вокзал</div>
+      <div class="query"><svg class="icon search" aria-hidden="true"><use href="#search"/></svg>договор</div>
       <fieldset class="pills">
-        <legend class="visually-hidden">Искать в</legend>
+        <legend class="visually-hidden">Показать результаты</legend>
         <label><input type="radio" class="visually-hidden" name="filter" id="all" checked>Все</label>
-        <label><input type="radio" class="visually-hidden" name="filter" id="wa">WhatsApp</label>
         <label><input type="radio" class="visually-hidden" name="filter" id="gm">Gmail</label>
-        <label><input type="radio" class="visually-hidden" name="filter" id="sms">SMS</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="tg">Telegram</label>
+        <label><input type="radio" class="visually-hidden" name="filter" id="wa">WhatsApp</label>
       </fieldset>
       <div aria-live="polite" class="hits">
-        <div class="hit wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><div><b>Аня Соколова</b><span>Встречаемся в 8 у <mark>вокзал</mark>а?</span></div></div>
-        <div class="hit gm"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><div><b>Билеты на поезд</b><span>Отправление в 08:25, Центральный <mark>вокзал</mark></span></div></div>
-        <div class="hit sms"><i>SMS</i><div><b>Такси</b><span>Поездка до <mark>вокзал</mark>а в 07:30</span></div></div>
+        <div class="hit gm"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><span class="visually-hidden">Gmail</span><div><b>Ирина · Финальная версия</b><span>Одна правка в <mark>договоре</mark>.</span></div></div>
+        <div class="hit tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span><div><b>Студия</b><span><mark>Договор</mark> согласовали.</span></div></div>
+        <div class="hit wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span><div><b>Саша</b><span>Что с <mark>договором</mark>?</span></div></div>
       </div>
     </div>
-    <div class="example replying">
-      <div class="example-head"><img src="./assets/anna.webp" alt="" width="42" height="42"><b>Аня Соколова</b></div>
-      <div class="bubble"><div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>09:38</time></div>Встречаемся в 8 у вокзала?</div>
-      <fieldset class="pills">
-        <legend>Где ответить Ане?</legend>
-        <label><input type="radio" class="visually-hidden" name="route" id="via-tg" checked><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram</label>
-        <label><input type="radio" class="visually-hidden" name="route" id="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp</label>
+    <div class="example thread">
+      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Финальная версия</b></div>
+      <fieldset class="pills"><legend class="visually-hidden">Вид переписки</legend>
+        <label><input type="radio" name="view" class="visually-hidden" id="letters">Письма</label>
+        <label><input type="radio" name="view" class="visually-hidden" id="as-chat" checked>Чат</label>
       </fieldset>
-      <div class="draft" aria-live="polite"><span class="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span></span><span class="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span></span>У главного входа. Я с кофе!</div>
+      <div class="mailroom" aria-live="polite">
+        <div><small>Вы → Ирина</small>Сроки остались прежними?</div>
+        <div><small>Ирина → вы, Саша</small>Да. Одна правка в договоре. Добавила адрес студии.<b><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Договор.pdf · Счёт.pdf</b></div>
+      </div>
+    </div>
+    <div class="example attachments">
+      <div class="example-head"><svg class="icon gmail-icon" aria-hidden="true"><use href="#gmail-icon"/></svg><b>Финальная версия</b></div>
+      <fieldset>
+        <legend>Что переслать из письма?</legend>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Договор.pdf</strong><small>248 КБ</small></span><input type="checkbox" id="contract" checked></label>
+        <label class="file"><i><svg class="icon file" aria-hidden="true"><use href="#file"/></svg></i><span><strong>Счёт.pdf</strong><small>64 КБ</small></span><input type="checkbox" id="invoice"></label>
+      </fieldset>
+      <div class="preview" aria-live="polite">
+        <div><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><b>Студия</b> · Telegram</div>
+        <div class="preview-files"><span class="pdf1"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Договор.pdf</span><span class="pdf2"><svg class="icon clip" aria-hidden="true"><use href="#clip"/></svg> Счёт.pdf</span><span class="empty">Выберите хотя бы один файл</span></div>
+      </div>
     </div>
     <p class="demo-note">Пример переписки. Ничего не отправится.</p>
+  </div>
+ </div>
+</section>
+<section class="wrap trip second" id="wa-on-android" aria-labelledby="wa-title">
+  <div class="story-text">
+    <div class="platform"><svg class="icon android" aria-hidden="true"><use href="#android"/></svg> Android · Облачное подключение</div>
+    <h2 id="wa-title">WhatsApp на&nbsp;<em>втором телефоне</em></h2>
+    <p>На&nbsp;втором телефоне выберите WhatsApp в&nbsp;Такте. На&nbsp;основном подтвердите привязку в&nbsp;WhatsApp по&nbsp;коду или QR-коду.</p>
+    <p>Включите уведомления. Они приходят и&nbsp;на&nbsp;заблокированный экран, даже если Такт в&nbsp;фоне.</p>
+    <p class="wa-info">Сервер Такта становится связанным устройством и&nbsp;может читать сообщения и&nbsp;вложения. <a href="./privacy.html#whatsapp">Как отключить</a></p>
+  </div>
+  <div class="lock-stage">
+    <input type="checkbox" id="unlocked" class="visually-hidden" aria-label="Открыть чат из уведомления" aria-controls="wa-chat">
+    <div class="locked">
+      <svg class="padlock icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="5.5" y="10" width="13" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <time>07:53</time>
+      <label for="unlocked" class="alert"><span class="signal"><svg class="icon syncopa" aria-hidden="true"><use href="#syncopa"/></svg> Такт<small>сейчас</small></span><strong>Новое сообщение WhatsApp</strong></label>
+      <span class="nudge">Нажмите на уведомление</span>
+    </div>
+    <div class="unlocked" id="wa-chat">
+    <div class="example replying">
+      <div class="example-head"><img src="./assets/anna.webp" alt="" width="42" height="42"><div><b>Аня Соколова</b><small>Общая переписка</small></div></div>
+      <div class="bubble"><div class="service"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp <time>07:53</time></div>Главный вход закрыт. Я у северного!</div>
+      <fieldset class="pills">
+        <legend>Где ответить Ане?</legend>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg> Telegram</label>
+        <label><input type="radio" class="visually-hidden" name="route" id="via-wa" checked><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg> WhatsApp</label>
+      </fieldset>
+      <div class="draft" aria-live="polite"><span class="via-tg"><svg class="icon telegram" aria-hidden="true"><use href="#telegram"/></svg><span class="visually-hidden">Telegram</span></span><span class="via-wa"><svg class="icon whatsapp" aria-hidden="true"><use href="#whatsapp"/></svg><span class="visually-hidden">WhatsApp</span></span>Иду к тебе. Я с кофе!</div>
+    </div>
+      <label for="unlocked" class="relock"><svg class="icon back" aria-hidden="true"><use href="#back"/></svg> К уведомлению</label>
+    </div>
   </div>
 </section>
 <section class="reading" id="subscriptions">
   <div class="wrap feed">
     <div class="story-text">
       <h2>Каналы и&nbsp;рассылки в&nbsp;одной <em>ленте</em></h2>
-      <p>Маршрут от&nbsp;местного гида в&nbsp;Telegram, прогноз на&nbsp;почте. Откройте «Подписки» и&nbsp;читайте их&nbsp;подряд. Личные сообщения останутся в&nbsp;чатах.</p>
-      <p>Начали читать канал Telegram в&nbsp;поезде? Дома откройте его на&nbsp;компьютере с&nbsp;того&nbsp;же поста. Для этого свяжите устройства в&nbsp;Такте и&nbsp;войдите в&nbsp;один аккаунт Telegram.</p>
+      <p>Читайте канал гида в&nbsp;Telegram и&nbsp;прогноз погоды из&nbsp;почты в&nbsp;«Подписках». Личные сообщения останутся в&nbsp;чатах.</p>
+      <p>Свяжите устройства в&nbsp;Такте и&nbsp;войдите в&nbsp;один аккаунт Telegram. На&nbsp;компьютере канал откроется на&nbsp;том&nbsp;же посте, что и&nbsp;на&nbsp;телефоне.</p>
     </div>
     <figure class="postcard">
       <div class="post">
