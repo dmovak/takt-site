@@ -284,6 +284,9 @@ details a{color:var(--pine);font-weight:620}
 .night .primary{background:#fff9e9;color:var(--pine)}
 .night .primary:hover{background:#def0cb}
 .night .actions{gap:clamp(22px,2.1vw,34px)}
+.night .fedora{margin-top:36px;scroll-margin-top:72px}
+.night .fedora p{margin:0 0 16px;font-weight:620}
+.night .fedora .actions{gap:14px 18px}
 .night a:focus-visible,footer a:focus-visible{outline-color:var(--paper)}
 .release{font-weight:620;font-size:clamp(15px,1.14vw,17px)}
 .release:hover,.foot a:hover{color:#ffdfa1}
