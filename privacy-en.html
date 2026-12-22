@@ -21,9 +21,9 @@
   <nav aria-label="Sections"><a href="./en.html">About Takt</a><a href="#support">Support</a> <a href="./privacy.html" hreflang="ru" lang="ru">Русский</a></nav>
 </header>
 <h1>Privacy policy</h1>
-<p class="meta">Takt (Такт) · Android and KDE Plasma · 19 December 2026</p>
+<p class="meta">Takt (Такт) · Android and KDE Plasma · 22 December 2026</p>
 <p>You choose which accounts to connect to Takt. The features available and the permissions Takt requests depend on your platform and the services you choose.</p>
-<nav aria-label="In this policy"><a href="#gmail">Google data</a><a href="#desktop">Desktop</a><a href="#android">Android</a><a href="#remove">Deleting data</a></nav>
+<nav aria-label="In this policy"><a href="#gmail">Google data</a><a href="#desktop">Desktop</a><a href="#android">Android</a><a href="#takt-delete">Delete Takt profile</a><a href="#remove">Disconnect Gmail</a></nav>
 <section id="gmail">
 <h2>Gmail access and use of Google data</h2>
 <h3>What data Takt needs and why</h3>
@@ -51,12 +51,13 @@
 <p>Takt brings together email, Telegram, WhatsApp, SMS and private Takt chats on Android. You choose what to connect. You can use the other services without a Takt profile.</p>
 <p>When you connect an account, the provider you choose processes your email address, phone number, sign-in details and access requests. For business email, Takt connects to the IMAP and SMTP servers you specify. Takt uses access tokens, app passwords and your Telegram session to maintain your connections.</p>
 <h2>Private Takt chats</h2>
-<p>For these chats, Takt generates a key pair on your device. <b>The name you choose and your profile’s public key become public on the Nostr network.</b> You can use a pseudonym. You do not need a phone number or email address. To start a chat, exchange public addresses with the other person. Before sending confidential information, verify their address through a channel you already use with them. Different people can use the same name.</p>
+<p>Takt creates a key pair on your device for Takt chats. <b>By default, Nostr makes your public key and a random alias visible to everyone.</b> The people you chat with can see the name you choose. You can publish that name on Nostr under Settings → Takt → Name and privacy. If you turn off publishing, other network participants may still have copies of a previously published name. You do not need a phone number or email address. To start a chat, exchange public addresses and verify the address through a channel you already use with the other person. Different people can use the same name.</p>
 <p>The QR code and invitation link contain your profile’s public key. The camera reads the QR code on your device. When you search for a recipient, the service you select may receive the search query. Once you confirm, Takt sends the link and your message to the selected recipient through the channel you choose. Your carrier’s SMS rates apply. If you select “Share via Android”, the app you choose receives the link. Copying an address places it on the Android clipboard.</p>
 <p>Takt uses Marmot end-to-end encryption for text, photos, voice messages and files. For delivery, Takt uses independent Nostr servers, including relay.eu.whitenoise.chat, relay.us.whitenoise.chat and relay.ditto.pub. They receive public profile information, technical data needed to establish a connection and encrypted messages. Encrypted attachments pass through Blossom servers, including blossom.divine.video and blossom.ditto.pub. Takt may also download attachments from cdn.divine.video. Server operators can see your device’s IP address, the time of the connection and the amount of data transferred. Each operator sets its own retention periods.</p>
 <p>Searches in the Takt tab run on your device. Searching across all channels may send your query to other connected services. Takt does not automatically send messages from these chats by SMS. Message and invitation notifications hide the sender’s name and message text.</p>
 <p>Takt stores your keys and chat history in private app storage and uses Android Keystore to protect the keys. Sending or viewing attachments may leave unencrypted copies in the app’s private cache. When you return to the app with Takt chats connected, it deletes temporary files more than a day old. If you open a file in another app, that app gets temporary permission to read it for up to 15 minutes and can save a copy.</p>
-<p>Disconnecting Takt chats stops message exchange and keeps your profile on the device. If you clear app storage in Android or uninstall Takt, you will lose access to this profile and your local chat history. This version does not support key recovery. Your public profile, copies on independent servers and other people’s copies of messages will remain.</p>
+<p>Under “Access and history”, you can save your profile key in a password-protected file and use it to sign in on another device. To recover available chat history, you need a linked device or a separate backup and a 24-word recovery phrase. If you enable backups, Marmot stores encrypted archives on independent servers. Each server sets its own retention period.</p>
+<p>Disconnecting Takt chats keeps your profile and messages on the device. <a href="#takt-delete">How to request deletion of your Takt profile and data</a>.</p>
 <h2>Linked devices for SMS</h2>
 <p>If Takt has access to contacts on your phone, it includes contact names when syncing SMS by default. This applies only to numbers in the conversations you sync. Names stored locally on the second device take precedence. You can turn off name sharing under “Linked devices” on your phone. The next successful sync will remove the shared names.</p>
 <p>You can choose to link your phone to one other device in Takt. Scan the QR code with your phone, compare the digits and confirm access through Android. The camera reads the code on your device. Takt does not save the image.</p>
@@ -72,6 +73,7 @@
 <p>Accounts previously connected locally continue to use the original delivery method. For WhatsApp notifications on devices with Google services, Takt requests the sender’s public key from the connected account. Google issues a separate Web Push address for the Takt installation, and the phone registers it with WhatsApp. The signal triggers a sync. Messages arrive over the phone’s encrypted connection to WhatsApp. You can turn off notifications in Takt. Earlier test versions used a Takt gateway in Google Cloud. Logs of requests to the old addresses are kept for up to 30 days.</p>
 <h2>Conversations, contacts and files</h2>
 <p>Takt requests messages, conversation participants, attachments and read status from providers to display them on your device. Takt sends the recipients you select and the message content through the service for the relevant account. With your permission, the app can check a contact against your phone’s address book. Takt uses the microphone and camera when you record voice and video messages. When you send a message, the recipients receive the recordings and files you select.</p>
+<p>If you enable “Show linked contacts” under “Linked devices”, opening a profile sends that person’s email, Telegram, WhatsApp and Takt addresses from your phone to your other linked Takt devices. Searching your phone’s address book for matches requires your permission.</p>
 <p>For Gmail, Takt uses permission to read and modify email to display conversations and newsletters, send email, change labels and read status, and move messages into and out of the archive and Trash. Takt uses Gmail data for the email features you choose. Takt’s use and transfer of Google data comply with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Takt does not use email content or contacts to target ads.</p>
 <p>When you use Telegram, Takt tells Telegram when the app is open and when you are typing a message. Telegram uses your account privacy settings to determine who can see these statuses.</p>
 <h2>When data leaves the selected account</h2>
@@ -80,6 +82,20 @@
 <h2>Storage and deletion on Android</h2>
 <p>Takt keeps connection details, drafts, outgoing messages awaiting delivery and list snapshots in private app storage. Takt encrypts sensitive records using a key protected by Android Keystore. Takt saves recently opened emails and emails prepared for reading, including inline images, in encrypted storage. Takt uses these copies for up to seven days. When you disconnect an email account, Takt deletes its copies for that account. The app also uses device memory, a private cache and temporary files to display and transfer media. Documents you export stay in the location you choose.</p>
 <p>To disconnect an account, open Settings and select the relevant connection. To delete all local data, clear Takt’s storage in Android settings or uninstall the app. Delete any files you exported separately. You can revoke Google access in your Google Account’s connection settings and end your Telegram session under “Devices” in Telegram. Each provider manages email and conversations on its servers.</p>
+</section>
+<section id="takt-delete">
+<h2>Delete your Takt profile and associated data</h2>
+<p><strong>You can request deletion from any device, even if you uninstalled Takt or lost access to your profile.</strong> Email the publisher at <a href="mailto:dmovak@gmail.com?subject=Delete%20my%20Takt%20profile%20and%20data">dmovak@gmail.com</a> with the subject “Delete my Takt profile and data”. If Settings → Takt includes “Profile and data deletion”, tap “Prepare email”. Review and send the draft in your email app. For earlier versions, email the address above directly.</p>
+<p>Say what you want deleted, such as your Takt profile and all associated data held by the publisher. You can include your public <code>npub</code> address if you know it. If you do not, name the service you used. The publisher may need more information to verify the request. <strong>Do not send your private key, key file, recovery phrase, passwords, sign-in codes or private messages.</strong></p>
+<h3>What the publisher can delete</h3>
+<p>Your request covers data the publisher holds and can link to you. This may include support correspondence and, if you used the WhatsApp cloud connection, session data and chat history on the Takt server. To revoke server access, unlink it under “Linked devices” in the official WhatsApp app. In your email, you can ask how long processing will take, what data will remain, why and for how long. Timing depends on verification and where the data is stored.</p>
+<h3>Remove the profile from your devices</h3>
+<ol>
+  <li>If backups are enabled, go to Settings → Takt → Access and history → Chat history backup → Stop new backups. This stops the creation of new archives.</li>
+  <li>Under Settings → Linked devices → Takt, select another device and unlink it. Once that device receives the command, go to Settings → Takt → Delete local copy on that device. Repeat for other linked devices. Turn off SMS syncing separately.</li>
+  <li>“Disconnect on this device” keeps your profile and messages. To erase them on your main device, clear Takt’s storage in Android settings or uninstall Takt. <strong>This removes local data for all connections and all local drafts. Without a copy of your key, you may permanently lose access to the profile.</strong> Delete exported files and saved copies of your key separately.</li>
+</ol>
+<p>The key on your devices controls your Nostr profile. The publisher cannot remotely erase that key, recipients’ copies or data on independent servers used by Takt. Public profile details, encrypted messages, attachments and existing archives may remain there. Deleting Takt data does not close your accounts with connected services.</p>
 </section>
 <section id="remove">
 <h2>How to disconnect Gmail and delete data</h2>
@@ -92,7 +108,7 @@
 </section>
 <section id="support">
 <h2>Support and data questions</h2>
-<p>You can contact the publisher of Takt at <a href="mailto:dmovak@gmail.com">dmovak@gmail.com</a>. Describe the issue and include your app version. Do not send passwords, sign-in codes, keys or private messages.</p>
+<p>You can contact the publisher of Takt at <a href="mailto:dmovak@gmail.com">dmovak@gmail.com</a>. Describe the issue and include your app version. Do not send passwords, sign-in codes, private keys or private messages.</p>
 </section>
 <footer><a href="./en.html">About Takt</a><a href="./privacy-en.html">Privacy policy</a></footer>
 </main>
