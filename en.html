@@ -284,12 +284,12 @@
     </details>
     <details>
       <summary>Can I use Takt on my computer? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
-      <p>Yes. <a href="#fedora">Download Takt for Fedora 44 or 45 with KDE Plasma</a> and open the RPM in Discover. If you have version 0.6.11 or earlier, quit Takt with Ctrl+Q first. After installation, you can update from Settings without a GitHub account.</p>
+      <p>Yes. For your first installation, <a href="#fedora">download an RPM for Fedora 44 or 45 with KDE Plasma</a> and open it in Discover. Installing the system components requires administrator access. Future updates are installed for your user account from Settings.</p>
     </details>
     <details id="fedora-update">
-      <summary>What if Takt won’t update on Fedora? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
-      <p>Open Settings → Updates and select Install. If Fedora doesn’t ask you to confirm, select Open in Fedora installer. Takt will check the file again. After installation, select Restart Takt.</p>
-      <p>If the installer option is missing, quit Takt with Ctrl+Q, <a href="#fedora">download the RPM for your computer</a> and open it in Discover. You can keep your existing installation.</p>
+      <summary>How do I update Takt without an administrator password? <svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+      <p>Starting with version 0.6.20, go to Settings → Updates, select Install, then Restart Takt.</p>
+      <p>If an older version asks for a password, <a href="./Takt-Update.zip" download>download the Fedora update tool</a>. Extract the ZIP, open Takt-Update and select “Проверить и обновить” (Check and update). Quit the old app with Ctrl+Q, then select “Открыть Такт” (Open Takt). Keep the system RPM installed. Your profile and chats stay on this computer.</p>
     </details>
   </div>
 </section>
@@ -302,11 +302,15 @@
       <a class="release" href="https://github.com/dmovak/dmovak.github.io/releases/latest">Release and SHA-256 <svg class="icon diagonal" aria-hidden="true"><use href="#diagonal"/></svg></a>
     </div>
     <div id="fedora" class="fedora">
-      <p>Fedora 44 / 45 · KDE Plasma · 0.6.19</p>
+      <p>Fedora 44 / 45 · KDE Plasma · 0.6.20</p>
       <div class="actions" role="group" aria-label="Download an RPM for Fedora">
-        <a class="button primary" type="application/x-rpm" href="https://github.com/dmovak/takt-site/releases/download/v0.6.19-kde.1/takt-desktop-0.6.19-1.x86_64.rpm">RPM · Intel / AMD</a>
-        <a class="button primary" type="application/x-rpm" href="https://github.com/dmovak/takt-site/releases/download/v0.6.19-kde.1/takt-desktop-0.6.19-1.aarch64.rpm">RPM · ARM64</a>
+        <a class="button primary" type="application/x-rpm" href="https://github.com/dmovak/takt-site/releases/download/v0.6.20-kde.1/takt-desktop-0.6.20-1.x86_64.rpm">RPM · Intel / AMD</a>
+        <a class="button primary" type="application/x-rpm" href="https://github.com/dmovak/takt-site/releases/download/v0.6.20-kde.1/takt-desktop-0.6.20-1.aarch64.rpm">RPM · ARM64</a>
         <a class="release" href="https://github.com/dmovak/takt-site/releases/latest">Releases and SHA-256 <svg class="icon diagonal" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <div class="update-path">
+        <a class="release" href="./Takt-Update.zip" download>Update without admin rights <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+        <span>For versions before 0.6.20. Extract the ZIP and open Takt-Update.</span>
       </div>
     </div>
   </div>
